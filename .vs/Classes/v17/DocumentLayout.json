@@ -1,0 +1,415 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Cocos2d-x-homework\\CardGame\\Classes\\services\\CardMatchService.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:services\\CardMatchService.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Cocos2d-x-homework\\CardGame\\Classes\\services\\CardMatchService.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:services\\CardMatchService.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Cocos2d-x-homework\\CardGame\\Classes\\utils\\IdGenerator.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:utils\\IdGenerator.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Cocos2d-x-homework\\CardGame\\Classes\\controllers\\CardController.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:controllers\\CardController.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Cocos2d-x-homework\\CardGame\\Classes\\controllers\\CardController.h||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:controllers\\CardController.h||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Cocos2d-x-homework\\CardGame\\Classes\\managers\\UndoManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:managers\\UndoManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Cocos2d-x-homework\\CardGame\\Classes\\managers\\UndoManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:managers\\UndoManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Cocos2d-x-homework\\CardGame\\Classes\\views\\CardView.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:views\\CardView.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Cocos2d-x-homework\\CardGame\\Classes\\views\\CardView.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:views\\CardView.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Cocos2d-x-homework\\CardGame\\Classes\\models\\UndoModel.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:models\\UndoModel.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Cocos2d-x-homework\\CardGame\\Classes\\models\\CardModel.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:models\\CardModel.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Cocos2d-x-homework\\CardGame\\Classes\\models\\CardModel.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:models\\CardModel.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Cocos2d-x-homework\\CardGame\\Classes\\HelloWorldScene.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HelloWorldScene.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Cocos2d-x-homework\\CardGame\\Classes\\controllers\\PlayFieldController.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:controllers\\PlayFieldController.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Cocos2d-x-homework\\CardGame\\Classes\\controllers\\PlayFieldController.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:controllers\\PlayFieldController.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Cocos2d-x-homework\\CardGame\\Classes\\controllers\\GameController.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:controllers\\GameController.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Cocos2d-x-homework\\CardGame\\Classes\\controllers\\GameController.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:controllers\\GameController.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Cocos2d-x-homework\\CardGame\\Classes\\views\\PlayFieldView.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:views\\PlayFieldView.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Cocos2d-x-homework\\CardGame\\Classes\\views\\PlayFieldView.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:views\\PlayFieldView.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Cocos2d-x-homework\\CardGame\\Classes\\models\\UndoModel.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:models\\UndoModel.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Cocos2d-x-homework\\CardGame\\Classes\\models\\GameModel.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:models\\GameModel.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Cocos2d-x-homework\\CardGame\\Classes\\models\\GameModel.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:models\\GameModel.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Cocos2d-x-homework\\CardGame\\Classes\\AppDelegate.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AppDelegate.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IdGenerator.h",
+              "DocumentMoniker": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\utils\\IdGenerator.h",
+              "RelativeDocumentMoniker": "utils\\IdGenerator.h",
+              "ToolTip": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\utils\\IdGenerator.h",
+              "RelativeToolTip": "utils\\IdGenerator.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-11T10:19:59.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CardController.h",
+              "DocumentMoniker": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\controllers\\CardController.h",
+              "RelativeDocumentMoniker": "controllers\\CardController.h",
+              "ToolTip": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\controllers\\CardController.h",
+              "RelativeToolTip": "controllers\\CardController.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-11T10:09:22.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CardMatchService.h",
+              "DocumentMoniker": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\services\\CardMatchService.h",
+              "RelativeDocumentMoniker": "services\\CardMatchService.h",
+              "ToolTip": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\services\\CardMatchService.h",
+              "RelativeToolTip": "services\\CardMatchService.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-11T10:03:49.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CardMatchService.cpp",
+              "DocumentMoniker": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\services\\CardMatchService.cpp",
+              "RelativeDocumentMoniker": "services\\CardMatchService.cpp",
+              "ToolTip": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\services\\CardMatchService.cpp",
+              "RelativeToolTip": "services\\CardMatchService.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-11T10:03:58.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UndoManager.cpp",
+              "DocumentMoniker": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\managers\\UndoManager.cpp",
+              "RelativeDocumentMoniker": "managers\\UndoManager.cpp",
+              "ToolTip": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\managers\\UndoManager.cpp",
+              "RelativeToolTip": "managers\\UndoManager.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-11T10:03:13.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UndoManager.h",
+              "DocumentMoniker": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\managers\\UndoManager.h",
+              "RelativeDocumentMoniker": "managers\\UndoManager.h",
+              "ToolTip": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\managers\\UndoManager.h",
+              "RelativeToolTip": "managers\\UndoManager.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-11T10:03:03.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CardController.cpp",
+              "DocumentMoniker": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\controllers\\CardController.cpp",
+              "RelativeDocumentMoniker": "controllers\\CardController.cpp",
+              "ToolTip": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\controllers\\CardController.cpp",
+              "RelativeToolTip": "controllers\\CardController.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-11T10:09:13.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CardView.cpp",
+              "DocumentMoniker": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\views\\CardView.cpp",
+              "RelativeDocumentMoniker": "views\\CardView.cpp",
+              "ToolTip": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\views\\CardView.cpp",
+              "RelativeToolTip": "views\\CardView.cpp",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowGwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-10T05:48:48.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CardView.h",
+              "DocumentMoniker": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\views\\CardView.h",
+              "RelativeDocumentMoniker": "views\\CardView.h",
+              "ToolTip": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\views\\CardView.h",
+              "RelativeToolTip": "views\\CardView.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-10T05:21:18.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UndoModel.h",
+              "DocumentMoniker": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\models\\UndoModel.h",
+              "RelativeDocumentMoniker": "models\\UndoModel.h",
+              "ToolTip": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\models\\UndoModel.h",
+              "RelativeToolTip": "models\\UndoModel.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-11T10:00:01.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CardModel.h",
+              "DocumentMoniker": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\models\\CardModel.h",
+              "RelativeDocumentMoniker": "models\\CardModel.h",
+              "ToolTip": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\models\\CardModel.h",
+              "RelativeToolTip": "models\\CardModel.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-10T05:20:58.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CardModel.cpp",
+              "DocumentMoniker": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\models\\CardModel.cpp",
+              "RelativeDocumentMoniker": "models\\CardModel.cpp",
+              "ToolTip": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\models\\CardModel.cpp",
+              "RelativeToolTip": "models\\CardModel.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-11T09:59:05.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HelloWorldScene.cpp",
+              "DocumentMoniker": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\HelloWorldScene.cpp",
+              "RelativeDocumentMoniker": "HelloWorldScene.cpp",
+              "ToolTip": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\HelloWorldScene.cpp",
+              "RelativeToolTip": "HelloWorldScene.cpp",
+              "ViewState": "AgIAAPgAAAAAAAAAAAAAAGgCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-10T05:30:48.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PlayFieldController.cpp",
+              "DocumentMoniker": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\controllers\\PlayFieldController.cpp",
+              "RelativeDocumentMoniker": "controllers\\PlayFieldController.cpp",
+              "ToolTip": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\controllers\\PlayFieldController.cpp",
+              "RelativeToolTip": "controllers\\PlayFieldController.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-11T10:02:11.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PlayFieldController.h",
+              "DocumentMoniker": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\controllers\\PlayFieldController.h",
+              "RelativeDocumentMoniker": "controllers\\PlayFieldController.h",
+              "ToolTip": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\controllers\\PlayFieldController.h",
+              "RelativeToolTip": "controllers\\PlayFieldController.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-11T10:01:54.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GameController.cpp",
+              "DocumentMoniker": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\controllers\\GameController.cpp",
+              "RelativeDocumentMoniker": "controllers\\GameController.cpp",
+              "ToolTip": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\controllers\\GameController.cpp",
+              "RelativeToolTip": "controllers\\GameController.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-11T10:01:28.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PlayFieldView.cpp",
+              "DocumentMoniker": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\views\\PlayFieldView.cpp",
+              "RelativeDocumentMoniker": "views\\PlayFieldView.cpp",
+              "ToolTip": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\views\\PlayFieldView.cpp",
+              "RelativeToolTip": "views\\PlayFieldView.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-11T10:01:13.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PlayFieldView.h",
+              "DocumentMoniker": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\views\\PlayFieldView.h",
+              "RelativeDocumentMoniker": "views\\PlayFieldView.h",
+              "ToolTip": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\views\\PlayFieldView.h",
+              "RelativeToolTip": "views\\PlayFieldView.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-11T10:01:01.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UndoModel.cpp",
+              "DocumentMoniker": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\models\\UndoModel.cpp",
+              "RelativeDocumentMoniker": "models\\UndoModel.cpp",
+              "ToolTip": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\models\\UndoModel.cpp",
+              "RelativeToolTip": "models\\UndoModel.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-11T10:00:10.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GameController.h",
+              "DocumentMoniker": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\controllers\\GameController.h",
+              "RelativeDocumentMoniker": "controllers\\GameController.h",
+              "ToolTip": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\controllers\\GameController.h",
+              "RelativeToolTip": "controllers\\GameController.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-10T05:21:30.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "GameModel.cpp",
+              "DocumentMoniker": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\models\\GameModel.cpp",
+              "RelativeDocumentMoniker": "models\\GameModel.cpp",
+              "ToolTip": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\models\\GameModel.cpp",
+              "RelativeToolTip": "models\\GameModel.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-11T09:59:46.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GameModel.h",
+              "DocumentMoniker": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\models\\GameModel.h",
+              "RelativeDocumentMoniker": "models\\GameModel.h",
+              "ToolTip": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\models\\GameModel.h",
+              "RelativeToolTip": "models\\GameModel.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-11T09:59:36.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AppDelegate.cpp",
+              "DocumentMoniker": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\AppDelegate.cpp",
+              "RelativeDocumentMoniker": "AppDelegate.cpp",
+              "ToolTip": "D:\\Cocos2d-x-homework\\CardGame\\Classes\\AppDelegate.cpp",
+              "RelativeToolTip": "AppDelegate.cpp",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAowJgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-10T05:26:13.607Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

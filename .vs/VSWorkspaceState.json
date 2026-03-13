@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\controllers",
+    "\\managers",
+    "\\models",
+    "\\Resources\\res",
+    "\\Resources\\res\\res",
+    "\\Resources\\res\\res\\suits",
+    "\\services",
+    "\\systems",
+    "\\utils"
+  ],
+  "SelectedNode": "\\services\\CardMatchService.cpp",
+  "PreviewInSolutionExplorer": false
+}
